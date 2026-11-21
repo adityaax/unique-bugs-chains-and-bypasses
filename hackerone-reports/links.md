@@ -63,3 +63,6 @@
 
 22. CRLF Injection via redirect_uri Parameter - https://hackerone.com/reports/2147132
 <br>
+
+23. Reserved Server Resource Names Can Be Registered as Usernames, Resulting in Broken Accounts - https://hackerone.com/reports/275
+<br>
