@@ -186,3 +186,6 @@
 
 63. Race Condition in Multi-Step OTP Authentication Allows Account Takeover of Any User - https://medium.com/@keizobugbounty/race-condition-authentication-bypass-leads-to-full-account-takeover-6b5c9bc0a54d
 <br>
+
+64. Inconsistent API Authorization Checks Enabled OAuth Sandbox Escape and Unauthorized Access to Private Cloud Storage - https://medium.com/@hikmatnoun14/how-i-escaped-a-cloud-storage-sandbox-and-accessed-private-files-e0104d405f47
+<br>
