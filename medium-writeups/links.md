@@ -191,3 +191,4 @@
 <br>
 
 65. Zero-Click Organization Takeover in Cloud-runner via Unverified Email Change + Invitation Hijacking - https://medium.com/@sagar_kirola-G35638/zero-click-organization-takeover-in-cloud-runner-via-unverified-email-change-invitation-hijacking-64ae8801803c
+<br>
