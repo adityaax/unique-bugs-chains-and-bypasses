@@ -189,3 +189,5 @@
 
 64. Inconsistent API Authorization Checks Enabled OAuth Sandbox Escape and Unauthorized Access to Private Cloud Storage - https://medium.com/@hikmatnoun14/how-i-escaped-a-cloud-storage-sandbox-and-accessed-private-files-e0104d405f47
 <br>
+
+65. Zero-Click Organization Takeover in Cloud-runner via Unverified Email Change + Invitation Hijacking - https://medium.com/@sagar_kirola-G35638/zero-click-organization-takeover-in-cloud-runner-via-unverified-email-change-invitation-hijacking-64ae8801803c
